@@ -1,0 +1,88 @@
+/* Navbar base */
+.navbar {
+  background-color: #E0F4F5 !important; /* light navbar bg */
+  padding: 12px 0;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Brand (Novio Uniforms) */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #004D52 !important; /* dark teal for logo */
+  letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+  color: #9ACBD0 !important; /* hover accent */
+}
+
+/* Nav links */
+.navbar-nav .nav-link {
+  color: #004D52 !important; /* dark teal */
+  margin-left: 15px;
+  font-weight: 500;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #9ACBD0 !important; /* hover accent */
+  border-bottom: 2px solid #9ACBD0;
+}
+
+.navbar-nav .nav-link.active {
+  color: #48A6A7 !important; /* active link */
+  border-bottom: 2px solid #48A6A7;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  background-color: #F2EFE7; /* light dropdown bg */
+  border: none;
+  border-radius: 6px;
+  padding: 8px 0;
+}
+
+.dropdown-item {
+  color: #004D52; /* dark teal */
+  font-weight: 500;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #9ACBD0; /* hover accent */
+  color: #F2EFE7; /* light text */
+}
+
+/* Mobile Toggler */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='black' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+}
+
+/* Top contact & social bar */
+.top-bar {
+  font-size: 0.9rem;
+  background-color: #48A6A7 !important; /* darker teal for contrast */
+  color: #F2EFE7; /* light text */
+  transition: background-color 0.3s ease;
+}
+
+.top-bar a {
+  color: #F2EFE7;
+  transition: color 0.3s;
+}
+
+.top-bar a:hover {
+  color: #9ACBD0; /* hover accent */
+}
+.footer-logo {
+  height: 45px;   /* adjust as needed */
+  width: auto;
+  object-fit: contain;
+}

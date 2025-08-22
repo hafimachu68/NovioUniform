@@ -1,0 +1,166 @@
+/* =========================
+   About Page - Custom Theme
+========================= */
+
+:root {
+  --color-light: #F2EFE7;
+  --color-accent: #9ACBD0;
+  --color-highlight: #48A6A7;
+  --color-primary: #006A71;
+}
+
+/* Page Wrapper with Background */
+.aboutpage-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  color: var(--color-primary);
+  position: relative;
+  z-index: 2;
+}
+
+/* Background Image + Gradient Overlay */
+.aboutpage-wrapper {
+  background: linear-gradient(rgba(0,106,113,0.85), rgba(0,106,113,0.85)),
+              url("../images/download.jpeg") center/cover no-repeat;
+  min-height: 100vh;
+  padding: 60px 0;
+  display: flex;
+  align-items: center;
+}
+
+/* =====================
+   Heading Section
+===================== */
+.aboutpage-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.aboutpage-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--color-light);
+  letter-spacing: 2px;
+  position: relative;
+  display: inline-block;
+}
+
+.aboutpage-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 12px auto 0;
+  background: var(--color-accent);
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.aboutpage-title:hover::after {
+  width: 120px;
+}
+
+.aboutpage-subtitle {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--color-light);
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+.aboutpage-subtitle:hover {
+  opacity: 1;
+}
+
+/* =====================
+   Intro
+===================== */
+.aboutpage-intro {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  background: rgba(242,239,231,0.9);
+  padding: 20px 25px;
+  border-radius: 12px;
+  color: var(--color-primary);
+  margin-bottom: 50px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.aboutpage-intro:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+/* =====================
+   Mission & Vision
+===================== */
+.aboutpage-section h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-highlight);
+  margin-bottom: 12px;
+  transition: color 0.3s ease;
+}
+
+.aboutpage-section h3:hover {
+  color: var(--color-accent);
+}
+
+.aboutpage-section p {
+  background: var(--color-light);
+  padding: 18px 22px;
+  border-left: 6px solid var(--color-accent);
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease, background 0.3s ease;
+}
+
+.aboutpage-section p:hover {
+  transform: translateY(-8px);
+  background: var(--color-accent);
+  color: #fff;
+}
+
+/* =====================
+   Call to Action
+===================== */
+.aboutpage-cta {
+  text-align: center;
+  margin-top: 70px;
+}
+
+.aboutpage-cta h4 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-light);
+  margin-bottom: 10px;
+}
+
+.aboutpage-cta p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: var(--color-light);
+  opacity: 0.9;
+}
+
+.aboutpage-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--color-highlight), var(--color-accent), var(--color-primary));
+  background-size: 200% auto;
+  color: #fff !important;
+  font-size: 1.2rem;
+  padding: 14px 40px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background-position 1s ease;
+}
+
+.aboutpage-btn:hover {
+  transform: scale(1.08);
+  background-position: right center;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.3);
+  color: #fff !important;
+}
