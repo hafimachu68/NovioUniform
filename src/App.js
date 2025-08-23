@@ -24,7 +24,7 @@ function App() {
         <Navbar />
          {/* WhatsApp floating icon */}
       <a
-        href="https://wa.me/971581264868"  // Replace with your full number, like 971501234567
+        href="https://wa.me/971503143702"  // Replace with your full number, like 971501234567
         className="whatsapp-float"
         target="_blank"
         rel="noopener noreferrer"
